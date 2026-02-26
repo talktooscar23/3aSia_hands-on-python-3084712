@@ -1,7 +1,7 @@
-NAMES = ["John", "Paul", "George", "Ringo"]
+NAMES = ["Dubya", "Warlo", "Carlo", "Ringo"]
 AGES = [20, 21, 22, 23]
 
-JOHN = NAMES[0]
+JOHN = NAMES[1]
 PAUL = NAMES[1]
 
 JOHN_PAUL = NAMES[:2]
